@@ -2,7 +2,7 @@
 
 The place to engage in our joint efforts on building the Open Home Foundation device database <img height="20" alt="Screenshot 2026-01-26 at 08 21 18" src="https://github.com/user-attachments/assets/bc2fca74-da48-4f84-b152-568c72ca6ac1" />
 
-We have a simple vision:
+At its heart, our vision is simple:
 
 *Become a real-world, open & unbiased list of smart home devices – to enable informed decisions, for everyone.*
 
