@@ -8,5 +8,5 @@ Based on a simple vision:
 
 A community-powered resource built from anonymized data shared by <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" /> Home Assistant users around the world to give everyone the information they need to benefit from [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
 
-- [About](https://github.com/OHF-Device-Database/backlog-items/wiki/Open-Home-Foundation-%E2%80%90-Device-database)
-- [Discord](https://discord.com/channels/330944238910963714/1361754948949512203)
+- Read more [about the device database](https://github.com/OHF-Device-Database/backlog-items/wiki/Open-Home-Foundation-%E2%80%90-Device-database)
+- Engage in the discussions on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203)
