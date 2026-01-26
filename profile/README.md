@@ -10,3 +10,4 @@ A community-powered resource built from anonymized data shared by <img height="1
 
 - Read more [about the device database](https://github.com/OHF-Device-Database/backlog-items/wiki/Open-Home-Foundation-%E2%80%90-Device-database)
 - Engage in the discussions on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203)
+- Main [developer repo](https://github.com/OHF-Device-Database/device-database)
