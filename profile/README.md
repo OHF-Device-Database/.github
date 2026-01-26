@@ -1,8 +1,9 @@
 <img height="100" alt="Open Home Foundation-full wordmark-color-on-light" src="https://github.com/user-attachments/assets/f37a4400-2ea2-489e-93f0-6b72bb229f9c" />
 
-The place to engage in our joint efforts on building the Open Home Foundation device database.
+The place to engage in our joint efforts on building the Open Home Foundation device database <img height="20" alt="Screenshot 2026-01-26 at 08 21 18" src="https://github.com/user-attachments/assets/bc2fca74-da48-4f84-b152-568c72ca6ac1" />
 
 Based on a simple vision:
+
 *Become a real-world, open & unbiased list of smart home devices – to enable informed decisions, for everyone.*
 
 A community-powered resource built from anonymized data shared by <img height="15" alt="image" src="https://github.com/user-attachments/assets/ed44f16f-f430-4dc5-b369-2de113da168b" /> Home Assistant users around the world to give everyone the information they need to benefit from privacy, choice, and sustainability in their smart homes.
