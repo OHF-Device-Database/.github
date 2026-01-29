@@ -1,6 +1,6 @@
 <img height="100" alt="Open Home Foundation-full wordmark-color-on-light" src="https://github.com/user-attachments/assets/f37a4400-2ea2-489e-93f0-6b72bb229f9c" />
 
-The place to engage in our joint efforts on building the *Open Home Foundation device database* <img height="20" alt="Screenshot 2026-01-26 at 08 21 18" src="https://github.com/user-attachments/assets/bc2fca74-da48-4f84-b152-568c72ca6ac1" />
+The place to engage in building the *Open Home Foundation device database* <img height="20" alt="Screenshot 2026-01-26 at 08 21 18" src="https://github.com/user-attachments/assets/bc2fca74-da48-4f84-b152-568c72ca6ac1" />
 
 At its heart, our vision is simple:
 
