@@ -12,6 +12,7 @@ We're aiming for a community-powered resource built from anonymized data shared 
 We want to build it together with you <img height="20" alt="Screenshot 2026-01-26 at 08 21 18" src="https://github.com/user-attachments/assets/bc2fca74-da48-4f84-b152-568c72ca6ac1" />
 
 - [How we'll build the device database, together](https://www.home-assistant.io/blog/2026/02/02/about-device-database/)
+- [Preview edition now live](https://www.openhomefoundation.org/blog/building-the-device-database-together/)
 - Engage with the community on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203)
 - [Start a discussion](https://github.com/orgs/OHF-Device-Database/discussions)
 - Contribute to our [frontend repo](https://github.com/OHF-Device-Database/frontend) or [backend repo](https://github.com/OHF-Device-Database/device-database)
