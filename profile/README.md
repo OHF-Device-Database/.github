@@ -16,5 +16,5 @@ We want to build it together with you <img height="20" alt="Screenshot 2026-01-2
 - Engage with the community on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203)
 - [Start a discussion](https://github.com/orgs/OHF-Device-Database/discussions)
 - Contribute to our [frontend repo](https://github.com/OHF-Device-Database/frontend) or [backend repo](https://github.com/OHF-Device-Database/device-database)
-- Want to help translate the device database into your language? Email us at [devices@openhomefoundation.org](mailto:devices@openhomefoundation.org)
+- Want to help translate the device database into your language? Use the sign-up [link](https://app.lokalise.com/public/743837856a6c57e1405707.10709861/) for your project to join as a translator and check if your language is already available; if so, you can start immediately.
 - Read more [about the device database](https://github.com/OHF-Device-Database/backlog-items/wiki/Open-Home-Foundation-%E2%80%90-Device-database)
