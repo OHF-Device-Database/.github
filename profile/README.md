@@ -16,7 +16,7 @@ The Device Database is a community-powered resource. It combines anonymized data
 - 🗺️ Follow the work on the [project board](https://github.com/orgs/OHF-Device-Database/projects/1) and the [OHF roadmap](https://github.com/OpenHomeFoundation/roadmap)
 - 🌍 Help translate the Device Database: [join as a translator](https://app.lokalise.com/public/743837856a6c57e1405707.10709861/) and check whether your language is already available
 - 🛠️ Contribute code to the [frontend](https://github.com/OHF-Device-Database/frontend) or the [backend](https://github.com/OHF-Device-Database/device-database)
-- 🚩 Found wrong or outdated information? Reporting and contributing directly on device pages is rolling out step by step, starting with a limited group of testers
+- 🚩 Found wrong or outdated information? Reporting and contributing directly on device pages is rolling out step by step, starting with a limited group of testers. Want to become an early tester? [Join the waiting list!](https://forms.gle/XzUPYqWt7n1v7r4A8)
 
 ## Repositories
 
