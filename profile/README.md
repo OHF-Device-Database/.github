@@ -2,17 +2,13 @@
 
 # Device Database
 
-**A real-world, open and unbiased list of smart home devices, to enable informed decisions for everyone.**
-A Wikipedia of smart home devices, if you will.
+**A Wikipedia of connected devices, built from real-world data shared by everyone.**
 
 The Device Database is a community-powered resource. It starts from anonymized data shared by Home Assistant users around the world, grows through contributions from the community, and is enriched with trusted public sources such as certification databases. The goal is to give everyone the information they need to benefit from [privacy, choice and sustainability](https://www.openhomefoundation.org/about/) in their smart home.
 
 ## Use it
 
 - 🔍 [Browse the preview edition](https://device-database-preview.openhomefoundation.org/)
-- 📰 [Preview edition now live](https://www.openhomefoundation.org/blog/building-the-device-database-together/) (OHF blog)
-- 📖 [How we'll build the device database, together](https://www.home-assistant.io/blog/2026/02/02/about-device-database/) (Home Assistant blog)
-- 📚 [About the Device Database](https://github.com/OHF-Device-Database/backlog-items/wiki/Open-Home-Foundation-%E2%80%90-Device-database) (wiki)
 
 ## Build it with us
 
