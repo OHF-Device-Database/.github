@@ -2,9 +2,9 @@
 
 The place to engage in building the *Open Home Foundation Device Database* <img height="20" alt="Screenshot 2026-01-26 at 08 21 18" src="https://github.com/user-attachments/assets/bc2fca74-da48-4f84-b152-568c72ca6ac1" />
 
-Our vision is simple but ambitious:
+Our vision is simple yet ambitious:
 
-*A Wikipedia of connected devices, built from real-world data shared by everyone*
+*A Wikipedia of connected devices, built from real-world data shared by everyone.*
 
 We're aiming for a community-powered resource built from Home Assistant users, contributors and trusted external sources, aggregated into device pages anyone can search, filter and trust, retaining our core values of [privacy, choice, and sustainability](https://www.openhomefoundation.org/about/) in their smart homes.
 
