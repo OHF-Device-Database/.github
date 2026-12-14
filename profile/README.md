@@ -4,7 +4,7 @@
 
 **A Wikipedia of connected devices, built from real-world data shared by everyone.**
 
-The Device Database is a community-powered resource. It starts from anonymized data shared by Home Assistant users around the world, grows through contributions from the community, and is enriched with trusted public sources such as certification databases. The goal is to give everyone the information they need to benefit from [privacy, choice and sustainability](https://www.openhomefoundation.org/about/) in their smart home.
+The Device Database is a community-powered resource. It combines anonymized data from Home Assistant users, contributions from the community and trusted external sources into device pages anyone can search, filter and rely on, grounded in our core values of [privacy, choice and sustainability](https://www.openhomefoundation.org/about/).
 
 ## Use it
 
@@ -14,8 +14,8 @@ The Device Database is a community-powered resource. It starts from anonymized d
 
 - 💬 Talk to us on [Discord](https://discord.com/channels/330944238910963714/1361754948949512203) or [start a discussion](https://github.com/orgs/OHF-Device-Database/discussions)
 - 🗺️ Follow the work on the [project board](https://github.com/orgs/OHF-Device-Database/projects/1) and the [OHF roadmap](https://github.com/OpenHomeFoundation/roadmap)
-- 🛠️ Contribute code to the [frontend](https://github.com/OHF-Device-Database/frontend) or the [backend](https://github.com/OHF-Device-Database/device-database)
 - 🌍 Help translate the Device Database: [join as a translator](https://app.lokalise.com/public/743837856a6c57e1405707.10709861/) and check whether your language is already available
+- 🛠️ Contribute code to the [frontend](https://github.com/OHF-Device-Database/frontend) or the [backend](https://github.com/OHF-Device-Database/device-database)
 - 🚩 Found wrong or outdated information? Reporting and contributing directly on device pages is rolling out step by step, starting with a limited group of testers
 
 ## Repositories
